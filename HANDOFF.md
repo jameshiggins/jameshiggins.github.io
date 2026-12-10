@@ -20,8 +20,10 @@ What the branch changes:
   page now contains no em dashes. Date ranges keep their en dashes.
 - Hero availability line reads "Open to full-time and contract roles".
 - Hero nav gained an Education link, since the section already existed.
-- About heading now leads with the project management tenure: "Six years
+- About heading now leads with the project management tenure: "7+ years
   leading web delivery, grounded in 12+ years of hands-on development."
+  The count starts at NativeAds in July 2019, and both year figures are
+  written as numerals. The meta descriptions say "7+ years" to match.
 - About paragraph: "developers get clear answers without a hand-off" became
   "developers get technical answers from me directly, not relayed through
   someone else."
@@ -68,9 +70,6 @@ What the branch changes:
 - Sitefinity was removed from tags and tools because no project on the page
   mentions it. If it is a real skill, add it back in one line, ideally with a
   bullet that says where it was used.
-- The heading says "Six years leading web delivery". Falcon alone is just
-  over six years; with NativeAds it is closer to seven. The meta description
-  says "6+ years". Adjust if a different number is preferred.
 - The store domain is kept as RoderickAllan.com. The instruction to credit
   Solidsteel arrived as "Roger Allen", which looks like dictation. Check the
   spelling.
